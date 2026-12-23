@@ -1,0 +1,7 @@
+.env
+dataset/
+__pycache__/
+code/traces/*.json
+!code/traces/case_01.json
+log.txt
+*.xlsx
